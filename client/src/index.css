@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+/* Masonry helper for cards */
+.note-masonry {
+  column-gap: 1.25rem; /* gap between columns */
+}
+
+/* Ensure card doesn't break between columns */
+.note-card {
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Smooth transition for dark mode background */
+body {
+  transition: background-color 200ms ease, color 200ms ease;
+}
